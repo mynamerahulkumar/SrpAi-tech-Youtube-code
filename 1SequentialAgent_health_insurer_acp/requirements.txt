@@ -1,0 +1,23 @@
+# Core dependencies
+acp-sdk
+python-dotenv
+colorama
+
+# LangGraph and LangChain dependencies
+langgraph
+langchain
+langchain-openai
+langchain-community
+langchain-core
+
+# Additional tools
+duckduckgo-search
+
+# CrewAI dependencies (for existing crewAiInsurerservice.py)
+crewai
+crewai-tools
+
+# SmolAgents dependencies (for existing smolagenthospital.py)
+
+litellm
+nest_asyncio
